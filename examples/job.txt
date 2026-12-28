@@ -1,0 +1,6 @@
+Junior AI Builder — Tel Aviv
+
+We are looking for a junior developer to build AI-powered tools.
+Required: Python and SQL. Experience with LLM APIs is required.
+Advantage: TypeScript, React and Docker.
+You will work with Git on Linux and design REST APIs.
